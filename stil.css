@@ -1,0 +1,9 @@
+body { margin: 0; background: #140a0c; color: #f6e9dc; font: 17px/1.6 "Trebuchet MS", "Segoe UI", sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { color: #ff8a3c; font-size: 34px; line-height: 1.2; margin: 0 0 8px; }
+h2 { color: #ffd36b; font-size: 21px; margin: 32px 0 6px; }
+p { margin: 0 0 12px; }
+a { color: #8fe8ff; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 32px; }
+.tarih { color: #d9b48c; font-size: 15px; }
+hr { border: 0; border-top: 1px solid #4a2a28; margin: 48px 0; }
